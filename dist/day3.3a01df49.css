@@ -1,0 +1,63 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.heading {
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  display: flex;
+}
+
+.options button {
+  background-color: #fff;
+  border: none;
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+.search {
+  width: 500px;
+  height: 30px;
+}
+
+.profile button {
+  background-color: #fff;
+  border: none;
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+.heading img {
+  position: relative;
+  left: 20px;
+}
+
+.card {
+  text-align: center;
+  background-color: #adff2f;
+  border: 2px solid #000;
+  width: 200px;
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  margin-top: 5px;
+}
+
+.card-container {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 50px;
+  padding: 20px;
+  display: flex;
+}
+
+.card h1, .card h2 {
+  margin: 10px 0;
+  font-family: sans-serif;
+}
+/*# sourceMappingURL=day3.3a01df49.css.map */

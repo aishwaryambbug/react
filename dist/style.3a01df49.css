@@ -1,0 +1,37 @@
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.heading {
+  justify-content: space-between;
+  align-items: center;
+  height: 100px;
+  display: flex;
+}
+
+.options button {
+  background-color: #fff;
+  border: none;
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+.search {
+  width: 500px;
+  height: 30px;
+}
+
+.profile button {
+  background-color: #fff;
+  border: none;
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+.heading img {
+  position: relative;
+  left: 20px;
+}
+/*# sourceMappingURL=style.3a01df49.css.map */

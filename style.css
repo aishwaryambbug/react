@@ -1,0 +1,64 @@
+body {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+.heading {
+ height: 100px;
+ /* background-color: aqua; */
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+}
+
+.options button {
+margin-right: 20px;
+ background-color: white;
+ border: none;
+ font-size: 20px;
+}
+.search {
+ width: 500px;
+ height: 30px;
+}
+
+.profile button {
+margin-right: 20px;
+background-color: white;
+ border: none;
+ font-size: 20px;
+}
+
+.heading img {
+position: relative;
+ left: 20px;
+} 
+/* From your CSS image */
+.card {
+  width: 200px;
+  border: 2px solid black;
+  text-align: center;
+  background-color: greenyellow;
+}
+
+.card img {
+  height: 150px;
+  width: 150px;
+  margin-top: 5px;
+}
+
+/* Container to align cards like your first image */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 20px;
+  justify-content: center;
+}
+
+/* Optional styling for text consistency */
+.card h1, .card h2 {
+  margin: 10px 0;
+  font-family: sans-serif;
+}
